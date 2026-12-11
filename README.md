@@ -35,6 +35,7 @@ diagrams.
    - Arch/Manjaro: `sudo pacman -S tk git`
 
 2. Download the project and install dependencies:
+   
 git clone https://github.com/Laba-lab/ThermoCalc.git
 
 cd ThermoCalc
