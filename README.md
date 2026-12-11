@@ -22,19 +22,35 @@ diagrams.
 - Results export to CSV
 - Built-in help for the program, processes and gas selection
 
+
 ## Installation
 
+### macOS and Linux
+
+1. Install Python 3 and Tkinter.
+   - macOS: installer from python.org (includes Tkinter).
+     With Homebrew Python: `brew install python-tk`
+   - Ubuntu/Debian/Mint: `sudo apt install python3 python3-venv python3-pip python3-tk git`
+   - Fedora: `sudo dnf install python3-tkinter git`
+   - Arch/Manjaro: `sudo pacman -S tk git`
+
+2. Download the project and install dependencies:
 git clone https://github.com/Laba-lab/ThermoCalc.git
 
 cd ThermoCalc
 
+python -m venv .venv
+
+.venv\Scripts\activate
+
 pip install -r requirements.txt
 
-Tkinter is part of the standard Python installation on most systems.
+python ThermoCalc_v2.3.py
 
 ## Run
 
 python3 ThermoCalc_v2.3.py
+
 
 
 ## How to use
